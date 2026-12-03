@@ -1,0 +1,1 @@
+/* empty css               */import{c as e}from"./index-C4P-QHeW.js";var t=e();function n({children:e,logo:n=`/brand/herederas-logo.webp`,style:r}){return(0,t.jsx)(`main`,{className:`brand-page`,style:r,children:(0,t.jsxs)(`div`,{className:`card brand-card`,children:[(0,t.jsx)(`img`,{className:`logo`,src:n,alt:`Herederas del Reino`}),e]})})}export{n as t};

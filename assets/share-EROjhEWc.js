@@ -1,0 +1,4 @@
+import{o as e,r as t}from"./schedule-DEzXVKjw.js";import{S as n}from"./index-C4P-QHeW.js";function r(r,i){let{trato:a}=n(r.look),o=i??r.next?.start,s=o?`${t(o,r.schedule.timezone)} (${e(r.schedule.timezone)})`:r.scheduleText,c=a===`femenino`?`¡Te esperamos, amada!`:a===`masculino`?`¡Te esperamos, hermano!`:`¡Te esperamos!`;return[`✨ *${r.name}* ✨`,r.description,``,`🗓️ ${s}`,r.scheduleText&&o?`🔁 ${r.scheduleText}`:``,``,`👉 Entra aquí: ${r.joinUrl}`,r.needsPassword?`🔒 La sala tiene contraseña: pídela a la anfitriona.`:``,``,c,`— Reino Conecta · Herederas del Reino`].filter((e,t,n)=>e!==``||n[t-1]!==``).join(`
+`).replace(/\n{3,}/g,`
+
+`)}export{r as t};
